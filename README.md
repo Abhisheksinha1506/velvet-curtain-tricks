@@ -8,6 +8,9 @@ Click props on stage to perform six classic magic tricks, earn applause and take
 
 **Play it:** https://velvet-curtain-tricks.vercel.app
 
+
+![velvet-curtain-tricks Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Six classic tricks** — top hat to rabbit, playing card to ace, candle to flash, vase to doves, rope to knots, cup and ball.
